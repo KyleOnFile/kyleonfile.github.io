@@ -4,6 +4,13 @@ import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
 ---
 <Base title={`${site.titlePrefix} - Page not found`} path="/404">
+  <!-- The old site also answered at addresses ending in "/" (e.g. /udot/).
+       GitHub Pages doesn't, so send those to the same address without it. -->
+  <script is:inline>
+    if (location.pathname.length > 1 && location.pathname.endsWith('/')) {
+      location.replace(location.pathname.replace(/\/+$/, '') + location.search + location.hash);
+    }
+  </script>
   <header class="page-header">
     <h1 class="page-header__title">Page not found</h1>
     <p class="page-header__description">That page doesn't exist. <a href="/design">Back to the work</a>.</p>
