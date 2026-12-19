@@ -1,0 +1,79 @@
+---
+// The contact form. A static site has no server to receive it, so:
+//  - if "contactFormEndpoint" in src/data/site.json is set (Formspree, Netlify
+//    Forms, etc.), the form posts there and then shows "Thank you!";
+//  - if it's empty, the button opens the visitor's email app with the message filled in.
+import site from '../data/site.json';
+---
+<div class="module module--form">
+  <form class="contact-form" data-endpoint={site.contactFormEndpoint} data-email={site.email} novalidate>
+    <div class="field">
+      <label for="contact-name">Name *</label>
+      <input id="contact-name" name="name" type="text" placeholder="Your Name..." required />
+    </div>
+    <div class="field">
+      <label for="contact-email">Email Address *</label>
+      <input id="contact-email" name="email" type="text" placeholder="Your Email Address..." required />
+    </div>
+    <div class="field">
+      <label for="contact-message">Message *</label>
+      <textarea id="contact-message" name="message" placeholder="Your Message..." required></textarea>
+    </div>
+    <button class="contact-form__submit" type="submit">Contact</button>
+  </form>
+  <div class="contact-form__sent" hidden>Thank you!</div>
+</div>
+
+<script is:inline>
+  (() => {
+    const form = document.querySelector('.contact-form');
+    if (!form) return;
+    const sent = form.parentElement.querySelector('.contact-form__sent');
+
+    const check = (field) => {
+      const input = field.querySelector('input, textarea');
+      const value = input.value.trim();
+      let message = '';
+      if (!value) message = 'This field is required';
+      else if (input.name === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) message = 'Please enter a valid email address';
+      field.classList.toggle('field--error', !!message);
+      let note = field.querySelector('.field__error');
+      if (message && !note) {
+        note = document.createElement('div');
+        note.className = 'field__error';
+        field.appendChild(note);
+      }
+      if (note) note.textContent = message;
+      return !message;
+    };
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const ok = [...form.querySelectorAll('.field')].map(check).every(Boolean);
+      if (!ok) return;
+      const data = Object.fromEntries(new FormData(form));
+      const endpoint = form.dataset.endpoint;
+      if (!endpoint) {
+        const subject = encodeURIComponent('Message from ' + data.name);
+        const body = encodeURIComponent(data.message + '\n\n' + data.name + '\n' + data.email);
+        window.location.href = 'mailto:' + form.dataset.email + '?subject=' + subject + '&body=' + body;
+        return;
+      }
+      const button = form.querySelector('button');
+      button.disabled = true;
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data),
+        });
+        if (!response.ok) throw new Error(String(response.status));
+        form.hidden = true;
+        sent.hidden = false;
+      } catch (error) {
+        button.disabled = false;
+        alert("Sorry, that didn't send. Please email " + form.dataset.email + ' instead.');
+      }
+    });
+  })();
+</script>

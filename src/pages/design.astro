@@ -1,0 +1,9 @@
+---
+// Same page as the home page; the old site answered at both / and /design.
+import Base from '../layouts/Base.astro';
+import Gallery from '../components/Gallery.astro';
+import site from '../data/site.json';
+---
+<Base title={site.titlePrefix} description={site.description} path="/design">
+  <Gallery />
+</Base>

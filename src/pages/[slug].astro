@@ -1,0 +1,37 @@
+---
+// Every page other than the home page. One page is built for each file in src/data/pages.
+import Base from '../layouts/Base.astro';
+import Modules from '../components/Modules.astro';
+import ProjectCover from '../components/ProjectCover.astro';
+
+export function getStaticPaths() {
+  const files = import.meta.glob('../data/pages/*.json', { eager: true });
+  return Object.values(files).map((file) => {
+    const page = file.default ?? file;
+    return { params: { slug: page.slug }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+---
+<Base title={page.docTitle} description={page.description} path={`/${page.slug}`}>
+  {page.header && (
+    <header class="page-header">
+      <h1 class="page-header__title">{page.header.title}</h1>
+      {page.header.description && <p class="page-header__description">{page.header.description}</p>}
+    </header>
+  )}
+
+  <div class="modules">
+    <Modules modules={page.modules} />
+  </div>
+
+  {page.related && (
+    <section class="related">
+      <h3 class="related__title">{page.relatedTitle}</h3>
+      <div class="related__list" data-shuffle>
+        {page.related.map((project) => <ProjectCover project={project} variant="card" />)}
+      </div>
+    </section>
+  )}
+</Base>

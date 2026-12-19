@@ -1,0 +1,12 @@
+{
+  "slug": "contact",
+  "title": "Contact",
+  "docTitle": "KyleOnFile - Contact",
+  "description": "Kyle Adams is a digital product designer who's deeply interested in creating holistic, human-centered tools. Kyle's passion lies in design research & strategy, and he dreams of helping people better their lives with technology.",
+  "modules": [
+    {
+      "type": "contactForm",
+      "style": ""
+    }
+  ]
+}

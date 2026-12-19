@@ -1,0 +1,28 @@
+{
+  "name": "KYLE ADAMS",
+  "titlePrefix": "KyleOnFile",
+  "url": "https://kyleonfile.com",
+  "description": "Kyle Adams is a digital product designer who's deeply interested in creating holistic, human-centered tools. Kyle's passion lies in design research & strategy, and he dreams of helping people better their lives with technology.",
+  "keywords": "Kyle Adams,Design,Digital Experience,Digital Product,Experience Designer,Product Designer,Design Strategy,Design Reserach,Digital Communication,Speculative Design,Human Behavior,UX Case Study,UX Designer,UX Researcher,UX Strategy,UX Strategist,University of Utah,Multidisciplinary Design",
+  "nav": [
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Design",
+      "href": "/design"
+    },
+    {
+      "label": "Resume",
+      "href": "/resume"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/kyleonfile/",
+  "email": "hello@kyleonfile.com",
+  "contactFormEndpoint": ""
+}

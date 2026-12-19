@@ -1,0 +1,75 @@
+{
+  "slug": "about",
+  "title": "About",
+  "docTitle": "KyleOnFile - About",
+  "description": "Kyle Adams is a digital product designer who's deeply interested in creating holistic, human-centered tools. Kyle's passion lies in design research & strategy, and he dreams of helping people better their lives with technology.",
+  "modules": [
+    {
+      "type": "columns",
+      "valign": "top",
+      "columns": [
+        {
+          "flex": 960000000,
+          "modules": [
+            {
+              "type": "image",
+              "image": "cdf9f5b8-c0c9-4f27-a4ed-75c275b7a5d0",
+              "maxWidth": 1920,
+              "lightbox": true,
+              "style": "padding-top:0px;padding-bottom:20px"
+            }
+          ]
+        },
+        {
+          "flex": 2013322709,
+          "modules": [
+            {
+              "type": "image",
+              "image": "1cf26c71-45a5-4449-af5e-42e12f765b8e",
+              "maxWidth": 3840,
+              "lightbox": true,
+              "style": "padding-top:0px;padding-bottom:20px"
+            }
+          ]
+        }
+      ],
+      "style": ""
+    },
+    {
+      "type": "columns",
+      "valign": "top",
+      "columns": [
+        {
+          "flex": 128000000,
+          "modules": [
+            {
+              "type": "image",
+              "image": "7f0e55b5-db0c-4c75-ac19-a97b352087ad",
+              "maxWidth": 1920,
+              "lightbox": true,
+              "style": "padding-top:0px;padding-bottom:20px"
+            }
+          ]
+        },
+        {
+          "flex": 53285941,
+          "modules": [
+            {
+              "type": "image",
+              "image": "546f80c8-0cf6-466f-835e-023a1301c03a",
+              "maxWidth": 1920,
+              "lightbox": true,
+              "style": ""
+            }
+          ]
+        }
+      ],
+      "style": ""
+    },
+    {
+      "type": "text",
+      "html": "<div class=\"sub-title\" style=\"line-height: 20px; text-align: left;\"><span class=\"texteditor-inline-color\" style=\"color:#111111;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:26px;\">About</span></span></div><div class=\"texteditor-inline-lineheight\" style=\"line-height:23px; text-align:left;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\">I'm a digital product designer who's deeply interested in creating holistic, human-centered tools. My passion lies in design research &amp; strategy, and I dream of helping people better their lives with technology.</span></div><div class=\"texteditor-inline-lineheight\" style=\"line-height:23px; text-align:left;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\">Although I spend many hours working on a screen, nature is where I truly feel at-home. You'll often find me climbing, hiking, or skiing in my free time. Otherwise, I'll be hunkered down with an interesting book and a cup of coffee.</span></div><div class=\"texteditor-inline-lineheight\" style=\"line-height:23px; text-align:left;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\">I'm energetic, optimistic, and an innovative leader. I'm happiest when helping change the world for the better, no matter at what scale.</span></div>",
+      "style": "padding-top:20px"
+    }
+  ]
+}

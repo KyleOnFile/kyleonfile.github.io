@@ -1,0 +1,125 @@
+{
+  "slug": "naturalsystems",
+  "title": "Rambutan: Exploring a System",
+  "docTitle": "KyleOnFile - Rambutan: Exploring a System",
+  "description": "Ever seen one of these? Me neither, until I spent four months of my life researching it.",
+  "modules": [
+    {
+      "type": "image",
+      "image": "4aa8a1ec-31af-4065-aacc-77940407257a",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "55368091-3000-4252-a242-e319143a6320",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "67e4261e-ac7e-4066-bb64-c94e3c6f35d5",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "77bdbd10-1294-4543-9db9-81309a66ccbc",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "8d002e20-cc1a-4993-b3d5-09a1c20947de",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "62733cb7-8b9f-4d26-aee5-67a5e4b02a8e",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "button",
+      "label": "View System Archive Video",
+      "href": "https://youtu.be/wdvdqXW897o?feature=shared",
+      "newTab": true,
+      "look": {
+        "background": "#222222",
+        "color": "#ffffff",
+        "radius": "100px",
+        "fontFamily": "arial",
+        "fontSize": "14px",
+        "fontWeight": "bold",
+        "border": "none",
+        "hoverBackground": "rgba(34, 34, 34, 0.75)",
+        "hoverColor": "#ffffff"
+      },
+      "style": ""
+    },
+    {
+      "type": "button",
+      "label": "View System Archive Files",
+      "href": "/archive-files",
+      "newTab": false,
+      "look": {
+        "background": "#222222",
+        "color": "#ffffff",
+        "radius": "100px",
+        "fontFamily": "arial",
+        "fontSize": "14px",
+        "fontWeight": "bold",
+        "border": "none",
+        "hoverBackground": "rgba(34, 34, 34, 0.75)",
+        "hoverColor": "#ffffff"
+      },
+      "style": ""
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "translatingtransit",
+      "title": "Translating Transit",
+      "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "mindbodyspace",
+      "title": "Mind | Body | Space",
+      "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "mask",
+      "title": "\"Mask\"",
+      "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+      "date": "2022"
+    },
+    {
+      "slug": "communicationandtechnology",
+      "title": "Communication & Technology: Desirable Futures",
+      "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+      "date": "2024"
+    },
+    {
+      "slug": "udot",
+      "title": "UDOT Case Study & Redesign",
+      "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "wwlb",
+      "title": "What We Leave Behind",
+      "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+      "date": "2023"
+    }
+  ]
+}

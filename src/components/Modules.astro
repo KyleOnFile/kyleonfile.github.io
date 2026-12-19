@@ -1,0 +1,114 @@
+---
+// Renders a page's list of modules (images, text, buttons, grids, columns, embeds).
+// The list comes from the page's file in src/data/pages.
+import Picture from './Picture.astro';
+import ContactForm from './ContactForm.astro';
+
+const { modules, fraction = 1, first = true } = Astro.props;
+
+const widthOf = (style) => {
+  const m = /(?:^|;)width:([\d.]+)%/.exec(style || '');
+  return m ? Number(m[1]) / 100 : 1;
+};
+// Image grids: images sit in rows of equal height that fill the width.
+// A row is closed once its images' combined width-to-height ratio reaches 2,
+// which reproduces the row breaks of the old site's grids.
+const gridRows = (items) => {
+  const rows = [];
+  let row = [];
+  let ratio = 0;
+  for (const item of items) {
+    row.push(item);
+    ratio += item.w / item.h;
+    if (ratio >= 2) {
+      rows.push(row);
+      row = [];
+      ratio = 0;
+    }
+  }
+  if (row.length) rows.push(row);
+  return rows;
+};
+const buttonVars = (look = {}) =>
+  [
+    look.background && `--bg:${look.background}`,
+    look.color && `--fg:${look.color}`,
+    look.hoverBackground && `--bg-hover:${look.hoverBackground}`,
+    look.hoverColor && `--fg-hover:${look.hoverColor}`,
+    look.radius && `--radius:${look.radius}`,
+    look.fontFamily && `--button-font:${look.fontFamily}`,
+    look.fontSize && `font-size:${look.fontSize}`,
+    look.fontWeight && `font-weight:${look.fontWeight}`,
+  ]
+    .filter(Boolean)
+    .join(';');
+---
+{modules.map((m, i) => {
+  if (m.type === 'image') {
+    const picture = <Picture image={m.image} fraction={fraction * widthOf(m.style)} eager={first && i === 0} />;
+    return (
+      <div class="module module--image" style={m.style || undefined}>
+        {m.href ? <a href={m.href}>{picture}</a> : picture}
+        {m.caption && <div class="rich-text module__caption" set:html={m.caption} />}
+      </div>
+    );
+  }
+  if (m.type === 'text') {
+    return (
+      <div class="module module--text" style={m.style || undefined}>
+        <div class="rich-text" set:html={m.html} />
+      </div>
+    );
+  }
+  if (m.type === 'button') {
+    return (
+      <div class="module module--button" style={m.style || undefined}>
+        <a class="button" href={m.href} target={m.newTab ? '_blank' : undefined} rel={m.newTab ? 'noopener' : undefined} style={buttonVars(m.look)}>{m.label}</a>
+      </div>
+    );
+  }
+  if (m.type === 'grid') {
+    const rows = gridRows(m.items);
+    return (
+      <div class="module module--grid" style={m.style || undefined}>
+        <div class="grid" style={`--gutter:${m.gutter}px`}>
+          {rows.map((row) => (
+            <div class="grid__row">
+              {row.map((item) => (
+                <div class="grid__item" style={`flex-grow:${Math.round((item.w / item.h) * 10000) / 10000}`}>
+                  <Picture image={item.image} fraction={(fraction * widthOf(m.style)) / row.length} />
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+  if (m.type === 'columns') {
+    const total = m.columns.reduce((sum, c) => sum + c.flex, 0);
+    return (
+      <div class="module module--columns" style={m.style || undefined}>
+        <div class={`columns columns--${m.valign}`}>
+          {m.columns.map((c) => (
+            <div class="column" style={`flex:${c.flex}`}>
+              <Astro.self modules={c.modules} fraction={(fraction * c.flex) / total} first={false} />
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+  if (m.type === 'embed') {
+    return (
+      <div class="module module--embed" style={m.style || undefined}>
+        <div class="embed" style={`${m.maxWidth ? `max-width:${m.maxWidth}px;` : ''}--ratio:${m.ratio}%`}>
+          <iframe src={m.src} title="Embedded video" loading="lazy" allow="autoplay; picture-in-picture" allowfullscreen />
+        </div>
+      </div>
+    );
+  }
+  if (m.type === 'contactForm') {
+    return <ContactForm />;
+  }
+})}

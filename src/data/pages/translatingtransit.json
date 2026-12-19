@@ -1,0 +1,131 @@
+{
+  "slug": "translatingtransit",
+  "title": "Translating Transit",
+  "docTitle": "KyleOnFile - Translating Transit",
+  "description": "Helping educate and excite incoming refugees about Salt Lake City's public transit system.",
+  "modules": [
+    {
+      "type": "image",
+      "image": "139c0f4c-f7ba-47e4-bcdf-ce965e678910",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "77c3fd8b-1692-4809-873d-77e3420974c9",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "70d808f6-c476-44f1-9c7b-5be5a7b11a46",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "547379af-1fa9-475d-b226-e591f6678070",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "9462e073-76dd-4a81-a281-271287a71f90",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "a578cacd-5125-45fe-9d60-fa54636e8d5c",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "ab3ac47c-db5e-416f-b011-27ea9cdf9088",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "e8968df0-e10f-4607-9c68-660da1f58d8b",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "99699e55-add1-4174-b929-a24adb86ca4d",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "1978b0fb-ab09-40ec-882d-73882927c4db",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "382f6cf5-eaf4-4967-9898-04c066979426",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "embed",
+      "src": "https://www.youtube.com/embed/_bzmaQpWeP8?si=kNPD27aQefLERfM-",
+      "maxWidth": 1920,
+      "ratio": 56.25,
+      "style": ""
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "mask",
+      "title": "\"Mask\"",
+      "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+      "date": "2022"
+    },
+    {
+      "slug": "mindbodyspace",
+      "title": "Mind | Body | Space",
+      "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "naturalsystems",
+      "title": "Rambutan: Exploring a System",
+      "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "communicationandtechnology",
+      "title": "Communication & Technology: Desirable Futures",
+      "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+      "date": "2024"
+    },
+    {
+      "slug": "udot",
+      "title": "UDOT Case Study & Redesign",
+      "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "wwlb",
+      "title": "What We Leave Behind",
+      "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+      "date": "2023"
+    }
+  ]
+}

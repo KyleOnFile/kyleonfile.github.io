@@ -1,0 +1,22 @@
+---
+// The three icons the site uses. Drawn for this rebuild.
+const { name } = Astro.props;
+---
+{name === 'linkedin' && (
+  <svg class="icon" viewBox="0 0 30 24" aria-hidden="true">
+    <circle cx="8.9" cy="4.9" r="1.9" />
+    <rect x="7.2" y="8.2" width="3.4" height="10.8" />
+    <path d="M12.6 8.2H16v1.5c.6-1 1.6-1.8 3.1-1.8 2.4 0 3.9 1.6 3.9 4.9V19h-3.4v-5.7c0-1.5-.6-2.5-1.7-2.5-1.2 0-1.9.9-1.9 2.4V19h-3.4z" />
+  </svg>
+)}
+{name === 'email' && (
+  <svg class="icon" viewBox="0 0 30 24" aria-hidden="true">
+    <path d="M7.1 7.1a1 1 0 0 1 1-1h13.8a1 1 0 0 1 1 1L15 13z" />
+    <path d="M7.1 8.9 15 14.8l7.9-5.9V17a1 1 0 0 1-1 1H8.1a1 1 0 0 1-1-1z" />
+  </svg>
+)}
+{name === 'arrow-up' && (
+  <svg class="icon" viewBox="0 0 26 26" aria-hidden="true">
+    <path d="M13 24.4V2.6M4.9 10.2 13 2.1l8.1 8.1" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+)}

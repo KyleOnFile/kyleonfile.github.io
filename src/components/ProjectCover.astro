@@ -1,0 +1,20 @@
+---
+// A project tile: used big on the home page and small under "You may also like".
+import Picture from './Picture.astro';
+const { project, variant = 'row', eager = false } = Astro.props;
+const sizes = variant === 'row'
+  ? '(max-width: 540px) calc(100vw - 40px), 600px'
+  : '(max-width: 540px) calc(100vw - 40px), (max-width: 932px) 50vw, 400px';
+---
+<a class={`cover cover--${variant}`} href={`/${project.slug}`}>
+  <div class="cover__image">
+    <Picture image={project.cover} sizes={sizes} eager={eager} />
+  </div>
+  <div class="cover__details">
+    <div class="cover__text">
+      <div class="cover__title">{project.title}</div>
+      {project.date && <div class="cover__date">{project.date}</div>}
+      {project.description && <div class="cover__description">{project.description}</div>}
+    </div>
+  </div>
+</a>

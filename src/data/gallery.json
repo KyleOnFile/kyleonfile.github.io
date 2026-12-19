@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "udot",
+    "title": "UDOT Case Study & Redesign",
+    "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+    "description": "A complete teardown and revamp of the UDOT transit app, fueled by user testing and feedback."
+  },
+  {
+    "slug": "communicationandtechnology",
+    "title": "Communication & Technology: Desirable Futures",
+    "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+    "description": "A deep-dive research project about digital communication and its profound impacts."
+  },
+  {
+    "slug": "translatingtransit",
+    "title": "Translating Transit",
+    "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+    "description": "Helping educate and excite incoming refugees about Salt Lake City's public transit system."
+  },
+  {
+    "slug": "wwlb",
+    "title": "What We Leave Behind",
+    "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+    "description": "Big tech has few obligations towards the ethical handling of consumer data. What could go wrong?"
+  },
+  {
+    "slug": "mask",
+    "title": "\"Mask\"",
+    "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+    "description": "How does one relate to space when their senses completely betray them?"
+  },
+  {
+    "slug": "naturalsystems",
+    "title": "Rambutan: Exploring a System",
+    "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+    "description": "Ever seen one of these? Me neither, until I spent four months of my life researching it."
+  },
+  {
+    "slug": "mindbodyspace",
+    "title": "Mind | Body | Space",
+    "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+    "description": "Take your favorite place in the world—now design for it."
+  }
+]

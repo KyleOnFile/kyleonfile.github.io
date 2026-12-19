@@ -1,0 +1,11 @@
+---
+// Shown for any address that doesn't exist.
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+---
+<Base title={`${site.titlePrefix} - Page not found`} path="/404">
+  <header class="page-header">
+    <h1 class="page-header__title">Page not found</h1>
+    <p class="page-header__description">That page doesn't exist. <a href="/design">Back to the work</a>.</p>
+  </header>
+</Base>

@@ -1,0 +1,30 @@
+---
+// One image from public/images, with every size the browser can choose from.
+// `image` is a key from src/data/images.json. `fraction` is how much of the
+// page column the image fills (1 = full width), so the browser picks a sensible size.
+import images from '../data/images.json';
+
+const { image, fraction = 1, sizes, eager = false, alt = '', class: className } = Astro.props;
+const info = images[image];
+if (!info) throw new Error(`Image "${image}" is not in src/data/images.json. Run tools/optimize_images.py.`);
+
+const isGif = info.ext === 'gif';
+const src = isGif
+  ? `/images/${image}.gif`
+  : `/images/${image}-${info.widths.filter((w) => w <= 1920).pop() ?? info.widths[0]}.webp`;
+const srcset = isGif ? undefined : info.widths.map((w) => `/images/${image}-${w}.webp ${w}w`).join(', ');
+const pct = Math.round(fraction * 1000) / 10;
+const defaultSizes = `(max-width: 540px) calc(100vw - 40px), (max-width: 932px) calc(${pct}vw - 40px), (max-width: 1200px) ${Math.round(96 * fraction * 10) / 10}vw, ${Math.round(1152 * fraction)}px`;
+---
+<img
+  class={className}
+  src={src}
+  srcset={srcset}
+  sizes={isGif ? undefined : (sizes ?? defaultSizes)}
+  width={info.w}
+  height={info.h}
+  style={`aspect-ratio:${info.w}/${info.h}`}
+  alt={alt}
+  loading={eager ? 'eager' : 'lazy'}
+  decoding="async"
+/>

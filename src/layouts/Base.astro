@@ -1,0 +1,114 @@
+---
+// The frame every page shares: <head>, header, mobile menu, footer, back-to-top.
+import '../styles/site.css';
+import site from '../data/site.json';
+import Icon from '../components/Icon.astro';
+
+const { title, description = '', path = '/' } = Astro.props;
+const isCurrent = (href) => path === href;
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="keywords" content={site.keywords} />
+    {description && <meta name="description" content={description} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:image" content={`${site.url}/og-image.jpg`} />
+    <link rel="icon" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="canonical" href={`${site.url}${path}`} />
+  </head>
+  <body>
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="mobile-menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <div class="mobile-menu__contents">
+        <nav class="mobile-menu__nav" aria-label="Menu">
+          {site.nav.map((item) => (
+            <a href={item.href} class:list={{ 'is-current': isCurrent(item.href) }}>{item.label}</a>
+          ))}
+        </nav>
+        <ul class="social social--menu">
+          <li><a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" /></a></li>
+          <li><a href={`mailto:${site.email}`} aria-label="Email"><Icon name="email" /></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site">
+      <header class="site-header">
+        <nav class="site-nav" aria-label="Main">
+          {site.nav.map((item) => (
+            <a href={item.href} class:list={{ 'is-current': isCurrent(item.href) }}>{item.label}</a>
+          ))}
+        </nav>
+        <div class="site-logo"><a href="/design">{site.name}</a></div>
+        <ul class="social social--header">
+          <li><a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" /></a></li>
+          <li><a href={`mailto:${site.email}`} aria-label="Email"><Icon name="email" /></a></li>
+        </ul>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-controls="mobile-menu" data-menu-open>
+          <i></i><i></i><i></i>
+        </button>
+      </header>
+
+      <main>
+        <slot />
+      </main>
+
+      <footer class="site-footer">
+        <ul class="social social--footer">
+          <li><a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" /></a></li>
+          <li><a href={`mailto:${site.email}`} aria-label="Email"><Icon name="email" /></a></li>
+        </ul>
+      </footer>
+    </div>
+
+    <a class="to-top" href="#" aria-label="Back to top" data-to-top><Icon name="arrow-up" /></a>
+
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+
+        // Mobile menu
+        document.querySelector('[data-menu-open]').addEventListener('click', () => root.classList.add('menu-open'));
+        document.querySelector('[data-menu-close]').addEventListener('click', () => root.classList.remove('menu-open'));
+
+        // Back to top
+        document.querySelector('[data-to-top]').addEventListener('click', (event) => {
+          event.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // "You may also like": a different three each visit, as on the old site
+        const related = document.querySelector('[data-shuffle]');
+        if (related) {
+          const items = [...related.children];
+          for (let i = items.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [items[i], items[j]] = [items[j], items[i]];
+          }
+          items.forEach((item) => related.appendChild(item));
+        }
+
+        // Fade out before moving to another page of the site
+        document.addEventListener('click', (event) => {
+          const link = event.target.closest('a[href]');
+          if (!link || event.defaultPrevented || event.button !== 0) return;
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          if (link.target === '_blank' || link.origin !== location.origin) return;
+          if (link.pathname === location.pathname) return;
+          event.preventDefault();
+          document.body.classList.add('is-leaving');
+          setTimeout(() => { location.href = link.href; }, 250);
+        });
+        // Coming back with the browser's Back button: make sure the page is visible
+        window.addEventListener('pageshow', () => document.body.classList.remove('is-leaving'));
+      })();
+    </script>
+  </body>
+</html>

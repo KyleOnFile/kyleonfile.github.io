@@ -1,0 +1,152 @@
+{
+  "slug": "mindbodyspace",
+  "title": "Mind | Body | Space",
+  "docTitle": "KyleOnFile - Mind | Body | Space",
+  "description": "Take your favorite place in the world—now design for it.",
+  "modules": [
+    {
+      "type": "image",
+      "image": "ad609b87-361c-4199-91a5-a680c8493cbc",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-top:40px"
+    },
+    {
+      "type": "image",
+      "image": "7e899c4b-d6fd-42f4-83db-cc858233fd0b",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "3211dcee-9f48-4ba0-b41c-e6e8c2524968",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "84c80c5b-ec0e-401f-89e0-e029307f26da",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "45942ce3-4262-49c0-82b0-37b800b8967b",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "32a10bf6-0929-48cf-ad8b-313a1c5411d7",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "b10c2cf8-f6c5-4087-b7d2-58db6b443a63",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "f237af22-17de-4f8e-b8d8-a4f830c97cd3",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "44d3e19c-3422-4509-aa9d-9ead3993f86d",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "d330f27c-9f16-4200-b1b8-4d9fd05f7565",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    },
+    {
+      "type": "image",
+      "image": "cfe440e8-92e4-4f94-94ea-0afda43acb16",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "55b5d2b0-4de0-4ac6-ac50-4282139a2f61",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "89eadc6e-7e35-4cc1-ac81-b4fe1664d887",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "af01e008-0186-409c-bbf6-b47726f0da7c",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "b863e87a-070e-42e0-8e05-3c5d2be5f93f",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "wwlb",
+      "title": "What We Leave Behind",
+      "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "translatingtransit",
+      "title": "Translating Transit",
+      "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "communicationandtechnology",
+      "title": "Communication & Technology: Desirable Futures",
+      "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+      "date": "2024"
+    },
+    {
+      "slug": "naturalsystems",
+      "title": "Rambutan: Exploring a System",
+      "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "mask",
+      "title": "\"Mask\"",
+      "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+      "date": "2022"
+    },
+    {
+      "slug": "udot",
+      "title": "UDOT Case Study & Redesign",
+      "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+      "date": "2023"
+    }
+  ]
+}

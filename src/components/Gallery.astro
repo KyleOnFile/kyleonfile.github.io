@@ -1,0 +1,8 @@
+---
+// The project list shown on the home page (/ and /design).
+import gallery from '../data/gallery.json';
+import ProjectCover from './ProjectCover.astro';
+---
+<section class="gallery">
+  {gallery.map((project, i) => <ProjectCover project={project} variant="row" eager={i < 2} />)}
+</section>

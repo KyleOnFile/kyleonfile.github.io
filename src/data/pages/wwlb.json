@@ -1,0 +1,93 @@
+{
+  "slug": "wwlb",
+  "title": "What We Leave Behind",
+  "docTitle": "KyleOnFile - What We Leave Behind",
+  "description": "Big tech has few obligations towards the ethical handling of consumer data. What could go wrong?",
+  "modules": [
+    {
+      "type": "image",
+      "image": "fc7b3f71-5c16-497c-acb5-c12f8b00a451",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-top:40px;padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "5a5aef50-4f79-403d-b5c4-d0abd10193ce",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "9f32d6a5-c84b-47b7-9843-b949bb98cb2f",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "25b2f1fa-1d30-4445-bd13-d8c6b332cb4b",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:40px"
+    },
+    {
+      "type": "button",
+      "label": "Watch Full Presentation",
+      "href": "https://youtu.be/AntI20B46Fg?feature=shared",
+      "newTab": true,
+      "look": {
+        "background": "#df66a6",
+        "color": "#ffffff",
+        "radius": "100px",
+        "fontFamily": "var(--font)",
+        "fontSize": "14px",
+        "fontWeight": "bold",
+        "border": "none",
+        "hoverBackground": "#f8d761",
+        "hoverColor": "#ffffff"
+      },
+      "style": "padding-top:40px;padding-bottom:40px"
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "communicationandtechnology",
+      "title": "Communication & Technology: Desirable Futures",
+      "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+      "date": "2024"
+    },
+    {
+      "slug": "udot",
+      "title": "UDOT Case Study & Redesign",
+      "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "translatingtransit",
+      "title": "Translating Transit",
+      "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "naturalsystems",
+      "title": "Rambutan: Exploring a System",
+      "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "mindbodyspace",
+      "title": "Mind | Body | Space",
+      "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "mask",
+      "title": "\"Mask\"",
+      "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+      "date": "2022"
+    }
+  ]
+}

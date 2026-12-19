@@ -1,0 +1,181 @@
+{
+  "slug": "udot",
+  "title": "UDOT Case Study & Redesign",
+  "docTitle": "KyleOnFile - UDOT Case Study & Redesign",
+  "description": "A complete teardown and revamp of the UDOT transit app, fueled by user testing and feedback.",
+  "modules": [
+    {
+      "type": "image",
+      "image": "e1c467ec-8997-4457-9848-3a5fc6723d41",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-top:40px;padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "c1a5079d-ad63-4715-b640-0df9b872e968",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "e76cb20a-1886-4f66-8dc8-8ba67a87ef2b",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "9e1e9a43-e8bd-4ac2-a378-24117000d238",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "13c9034c-213f-4fda-bc0b-59d9034cb822",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "807b9e1e-e129-46a9-9f02-9f447cf12f67",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "a57c6a1c-029e-4246-aa5d-092845b756d7",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "6d606e63-bdfe-40d8-8a12-2824ce323ba3",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "b18901c5-9c41-48a9-b66a-98ef98a87177",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "d9ed172f-1dc1-4e50-8a35-567f3b826ee7",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "grid",
+      "gutter": 50,
+      "items": [
+        {
+          "image": "f28521ea-7642-4ad9-8b2b-b751b0cd90eb",
+          "w": 898,
+          "h": 1802
+        },
+        {
+          "image": "86055ef2-902e-48a6-bc6b-138f06a0bcad",
+          "w": 898,
+          "h": 1802
+        },
+        {
+          "image": "e740efae-7257-4337-8df1-63ce196272de",
+          "w": 898,
+          "h": 1802
+        }
+      ],
+      "style": "padding-bottom:0px;width:92%"
+    },
+    {
+      "type": "grid",
+      "gutter": 50,
+      "items": [
+        {
+          "image": "d942c8bf-37b7-4ec2-b534-09a7f0fa9f0b",
+          "w": 898,
+          "h": 1802
+        },
+        {
+          "image": "5eba19e1-05c3-4465-80b4-50704e83ab5a",
+          "w": 898,
+          "h": 1802
+        }
+      ],
+      "style": "padding-bottom:0px;width:60%"
+    },
+    {
+      "type": "image",
+      "image": "80615e6b-ce2f-49c4-9694-3b1e0113a50f",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:40px"
+    },
+    {
+      "type": "button",
+      "label": "Watch Full Presentation",
+      "href": "https://youtu.be/_HW5WVx-WRc?feature=shared",
+      "newTab": true,
+      "look": {
+        "background": "#0606d6",
+        "color": "#ffffff",
+        "radius": "100px",
+        "fontFamily": "arial",
+        "fontSize": "14px",
+        "fontWeight": "bold",
+        "border": "none",
+        "hoverBackground": "#191919",
+        "hoverColor": "#ffffff"
+      },
+      "style": "padding-top:40px;padding-bottom:40px"
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "wwlb",
+      "title": "What We Leave Behind",
+      "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "communicationandtechnology",
+      "title": "Communication & Technology: Desirable Futures",
+      "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+      "date": "2024"
+    },
+    {
+      "slug": "translatingtransit",
+      "title": "Translating Transit",
+      "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "mindbodyspace",
+      "title": "Mind | Body | Space",
+      "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "mask",
+      "title": "\"Mask\"",
+      "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+      "date": "2022"
+    },
+    {
+      "slug": "naturalsystems",
+      "title": "Rambutan: Exploring a System",
+      "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+      "date": "2021"
+    }
+  ]
+}

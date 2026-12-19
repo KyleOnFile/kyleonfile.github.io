@@ -1,0 +1,171 @@
+{
+  "slug": "mask",
+  "title": "\"Mask\"",
+  "docTitle": "KyleOnFile - \"Mask\"",
+  "description": "How does one relate to space when their senses completely betray them?",
+  "modules": [
+    {
+      "type": "text",
+      "html": "<div><span class=\"texteditor-inline-color\" style=\"color:#000000;\"><span style=\"font-family:var(--font); font-weight:500;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\">How does sound impact our relationship to space? And how might that relationship be abstracted?</span></span></span><br/></div>",
+      "style": "padding-top:40px;padding-bottom:20px;max-width:1000px"
+    },
+    {
+      "type": "image",
+      "image": "1741b117-472e-46c5-b64b-9c526810dbbb",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-top:0px;padding-bottom:30px"
+    },
+    {
+      "type": "text",
+      "html": "<div><span class=\"texteditor-inline-color\" style=\"color:#000000;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\"><span style=\"font-family:var(--font); font-weight:500;\">A [MASK] that responds to its environment was created, [MASK]ing captured sound through reflection and refraction.</span></span></span></div>",
+      "style": "padding-top:0px;padding-bottom:30px;max-width:1000px"
+    },
+    {
+      "type": "grid",
+      "gutter": 8,
+      "items": [
+        {
+          "image": "474e797c-2362-4320-be87-bf5f63c24d46",
+          "w": 3840,
+          "h": 5120
+        },
+        {
+          "image": "223397ed-2187-412b-a13c-336e3bb14a92",
+          "w": 1920,
+          "h": 1280
+        },
+        {
+          "image": "a21c33f4-083f-4981-a718-3978a8de9145",
+          "w": 1920,
+          "h": 2880
+        },
+        {
+          "image": "ffed4e67-0465-4056-a770-38f246ce2fbb",
+          "w": 1552,
+          "h": 3969
+        }
+      ],
+      "style": "padding-bottom:30px"
+    },
+    {
+      "type": "text",
+      "html": "<div><span class=\"texteditor-inline-color\" style=\"color:#000000;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\"><span style=\"font-family:var(--font); font-weight:500;\">The [MASK] is self-contained, compact, and includes shoulder bag for travel.</span></span></span><br/></div>",
+      "style": "padding-top:0px;padding-bottom:30px;max-width:1000px"
+    },
+    {
+      "type": "image",
+      "image": "9b2a08a1-66df-4799-bcae-807f27e12b35",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:40px"
+    },
+    {
+      "type": "text",
+      "html": "<div><span class=\"texteditor-inline-color\" style=\"color:#000000;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\"><span style=\"font-family:var(--font); font-weight:500;\">Deployment is simple. View [MASK] instructions below before attempting to engage in [MASK] assembly.</span></span></span></div>",
+      "style": "padding-top:0px;padding-bottom:30px;max-width:1000px"
+    },
+    {
+      "type": "image",
+      "image": "b2ac83a1-0b3f-4696-bc72-1aba983ce4d9",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-bottom:40px"
+    },
+    {
+      "type": "text",
+      "html": "<div><span class=\"texteditor-inline-color\" style=\"color:#000000;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\"><span style=\"font-family:var(--font); font-weight:500;\">Power-up all 12 speakers and 12 microphones. The web is spun; a cacophony ensues.</span></span></span></div>",
+      "style": "padding-top:0px;padding-bottom:30px;max-width:1000px"
+    },
+    {
+      "type": "image",
+      "image": "2cbf553c-1f49-4873-b41f-6d29c2036d57",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:50px"
+    },
+    {
+      "type": "image",
+      "image": "33be5382-b9f0-45cf-8c4c-48ecbcb72b0e",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:50px"
+    },
+    {
+      "type": "image",
+      "image": "4f5c5193-e678-4aa6-8353-1faaf2894f41",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:40px;width:38%"
+    },
+    {
+      "type": "text",
+      "html": "<div><span class=\"texteditor-inline-color\" style=\"color:#000000;\"><span class=\"texteditor-inline-fontsize\" style=\"font-size:20px;\"><span style=\"font-family:var(--font); font-weight:500;\">Please enjoy using [MASK] responsibly.</span></span></span></div>",
+      "style": "padding-top:0px;padding-bottom:30px"
+    },
+    {
+      "type": "image",
+      "image": "fa663369-4b0e-44fa-afaf-9bba1680e34e",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": "padding-bottom:40px"
+    },
+    {
+      "type": "button",
+      "label": "Watch Project Video",
+      "href": "https://youtu.be/S6aSYJhdSUM?feature=shared",
+      "newTab": true,
+      "look": {
+        "background": "#222222",
+        "color": "#ffffff",
+        "radius": "100px",
+        "fontFamily": "var(--font)",
+        "fontSize": "14px",
+        "fontWeight": "bold",
+        "border": "none",
+        "hoverBackground": "#f2f2f2",
+        "hoverColor": "#000000"
+      },
+      "style": "padding-top:40px;padding-bottom:25px"
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "wwlb",
+      "title": "What We Leave Behind",
+      "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "communicationandtechnology",
+      "title": "Communication & Technology: Desirable Futures",
+      "cover": "b5c673d5-1f73-419f-bebd-c8a704c94275-cover",
+      "date": "2024"
+    },
+    {
+      "slug": "udot",
+      "title": "UDOT Case Study & Redesign",
+      "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "mindbodyspace",
+      "title": "Mind | Body | Space",
+      "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "translatingtransit",
+      "title": "Translating Transit",
+      "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "naturalsystems",
+      "title": "Rambutan: Exploring a System",
+      "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+      "date": "2021"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "resume",
+  "title": "Resume",
+  "docTitle": "KyleOnFile - Resume",
+  "description": "Kyle Adams is a digital product designer who's deeply interested in creating holistic, human-centered tools. Kyle's passion lies in design research & strategy, and he dreams of helping people better their lives with technology.",
+  "modules": [
+    {
+      "type": "image",
+      "image": "fdf8f15a-84cf-4734-a01e-4fc7bbd3584e",
+      "maxWidth": 1920,
+      "lightbox": true,
+      "style": ""
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "communicationandtechnology",
+  "title": "Communication & Technology: Desirable Futures",
+  "docTitle": "KyleOnFile - Communication & Technology: Desirable Futures",
+  "description": "A deep-dive research project about digital communication and its profound impacts.",
+  "modules": [
+    {
+      "type": "image",
+      "image": "168f9ae9-1e0c-4700-8fbc-64097a2ef048",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "b3047c7f-7e24-4e07-aa23-8940eaaf7319",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "e0cc27b7-f5d3-42ca-bbc3-fdf3cbbd7dc0",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "8c66acc6-c874-47f8-adc9-13a4d43ea9db",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "2ac21d46-8593-45b9-bade-8da0609f8b7e",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "1832cede-31e4-4985-a211-7df08d31ce79",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "21907f7a-822d-46ad-9af6-84df94a2e9fa",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "2d67fd69-382c-445a-b24f-15c8ac952a44",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    },
+    {
+      "type": "image",
+      "image": "42c96c52-1101-4f3b-916d-bd9d8446fbf8",
+      "maxWidth": 3840,
+      "lightbox": true,
+      "style": "padding-bottom:0px"
+    }
+  ],
+  "relatedTitle": "You may also like",
+  "related": [
+    {
+      "slug": "naturalsystems",
+      "title": "Rambutan: Exploring a System",
+      "cover": "ee0a5598-160f-42b6-8825-bfa0c1d767bd-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "udot",
+      "title": "UDOT Case Study & Redesign",
+      "cover": "3df67956-c51a-4a6e-a1e2-2d901e8f27fa-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "translatingtransit",
+      "title": "Translating Transit",
+      "cover": "37ce0142-1660-406f-a6d8-4b87e3cc26ec-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "wwlb",
+      "title": "What We Leave Behind",
+      "cover": "61059e42-46e8-4d85-ad09-542f143dd72f-cover",
+      "date": "2023"
+    },
+    {
+      "slug": "mindbodyspace",
+      "title": "Mind | Body | Space",
+      "cover": "b4f80e44-15f4-4f3c-ba09-78daa0f53d7e-cover",
+      "date": "2021"
+    },
+    {
+      "slug": "mask",
+      "title": "\"Mask\"",
+      "cover": "3d21930d-5948-477f-813c-b3a82e70caf8-cover",
+      "date": "2022"
+    }
+  ]
+}
